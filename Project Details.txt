@@ -1,0 +1,65 @@
+Web Page Metadata Extractor
+
+Language: Python 3.10+
+Frontend: Streamlit
+Web Extraction: Requests, BeautifulSoup
+Data Processing: Pandas
+Export Formats: CSV, JSON
+
+Software features
+Function			Status
+Single URL extraction		Implemented
+Batch URL extraction		Implemented
+Page title extraction		Implemented
+Meta description extraction	Implemented
+Meta keywords extraction	Implemented
+Open Graph metadata		Implemented
+Twitter Card metadata		Implemented
+JSON-LD structured data		Implemented
+Canonical URL detection		Implemented
+Robots meta tag detection	Implemented
+H1–H6 heading extraction	Implemented
+Hyperlink extraction		Implemented
+Image and ALT text extraction	Implemented
+HTTP response status		Implemented
+Response duration		Implemented
+HTML page size			Implemented
+Basic SEO validation		Implemented
+Extraction history		Session-based
+CSV export			Implemented
+Excel export			Implemented
+JSON export			Implemented
+Error handling			Implemented
+Offline demonstration mode	Implemented
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted folder in VS Code or a terminal.
+Step 3: Create a Python virtual environment.
+Bash
+python -m venv venv
+
+Step 4: Activate the virtual environment.
+Bash (Windows)
+venv\Scripts\activate
+Bash (Linux or macOS:)
+source venv/bin/activate
+
+Step 5: Install dependencies.
+Bash
+python -m pip install -r requirements.txt
+
+Step 6: Launch the software.
+Bash
+python -m streamlit run app.py
+
+Step 7 — Open the application in your browser.
+Plain text
+http://localhost:8501
+
+
+Supported website platforms
+The extractor can analyze publicly accessible HTML pages from Shopify, WordPress, WooCommerce, Django, Flask, FastAPI, React, Next.js, and conventional HTML websites, provided the relevant metadata is present in the returned HTML.
+
+You can also use the batch extraction feature to inspect metadata across your multiple Shopify and WordPress websites.
